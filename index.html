@@ -9,14 +9,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="大日如来 わらじみこし祭り・お斎灯焼き｜山形県高畠町">
 <meta property="og:description" content="令和9年1月10日(日)15:00スタート。雪の高畠町を大わらじが進む。参加費無料・参加者募集中。">
-<meta property="og:image" content="images/katsugi1.JPG">
+<meta property="og:image" content="katsugi1.JPG">
 <meta property="og:locale" content="ja_JP">
 <meta name="theme-color" content="#0f0d0c">
 
 <style>
-/* ==========================================================
-   1. テーマ変数 ─ 炎 × いぶし銀
-   ========================================================== */
 :root{
   --flame:#e2521d;
   --flame-deep:#b5241f;
@@ -50,13 +47,9 @@ a{color:var(--ember);}
 a:focus-visible,button:focus-visible,summary:focus-visible{
   outline:2px solid var(--ember);outline-offset:3px;}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
-
-/* 単語の途中で改行させない共通指定 */
 .nb{display:inline-block;}
 
-/* ==========================================================
-   2. ヘッダー
-   ========================================================== */
+/* ヘッダー */
 .header{
   position:fixed;top:0;left:0;width:100%;z-index:50;
   display:flex;align-items:center;justify-content:space-between;
@@ -98,14 +91,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .gnav__cta:hover{filter:brightness(1.12);}
 @media(max-width:980px){.gnav__links{display:none;}.header{padding:13px 16px;}}
 
-/* ==========================================================
-   3. 覆い・演出パーツ
-   ========================================================== */
+/* 覆い・演出 */
 .veil{position:absolute;inset:0;z-index:0;}
 .veil--deep{background:linear-gradient(180deg,rgba(15,13,12,.86),rgba(15,13,12,.72) 45%,rgba(15,13,12,.94));}
 .veil--mid{background:linear-gradient(180deg,rgba(15,13,12,.74),rgba(15,13,12,.5) 50%,rgba(15,13,12,.84));}
 .veil--flame{background:linear-gradient(170deg,rgba(125,21,16,.78),rgba(15,13,12,.92));}
-
 .glow{
   position:absolute;left:50%;bottom:-18%;transform:translateX(-50%);
   width:150%;height:46%;z-index:1;pointer-events:none;
@@ -121,20 +111,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   background-image:radial-gradient(rgba(201,204,209,.5) 1px,transparent 1px);
   background-size:140px 140px;}
 
-/* ==========================================================
-   4. ヒーロー（画像クロスフェード）
-   ========================================================== */
+/* ヒーロー */
 .hero{
   position:relative;min-height:100svh;display:flex;align-items:center;
-  justify-content:center;text-align:center;padding:120px 20px 120px;
+  justify-content:center;text-align:center;padding:120px 20px;
   overflow:hidden;isolation:isolate;
 }
 .hero__stage{position:absolute;inset:0;z-index:-1;overflow:hidden;background:var(--ink-2);}
 .hero__slide{
   position:absolute;inset:-6% -3% 0;height:112%;
   background-position:center 40%;background-size:cover;background-repeat:no-repeat;
-  opacity:0;transition:opacity 2.4s ease;
-  will-change:opacity,transform;
+  opacity:0;transition:opacity 2.4s ease;will-change:opacity,transform;
 }
 .hero__slide.on{opacity:1;animation:kenburns 11s ease-out forwards;}
 @keyframes kenburns{
@@ -151,70 +138,46 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 }
 .hero__badge i{display:block;width:5px;height:5px;border-radius:50%;
   background:var(--ember);box-shadow:0 0 10px var(--ember);}
-
-/* 主題：大日如来 */
 .hero__deity{
   font-family:var(--mincho);font-weight:700;
-  font-size:clamp(1.2rem,3.6vw,2rem);
-  letter-spacing:.42em;margin:0 0 22px;color:var(--snow);
-  text-shadow:0 4px 26px rgba(0,0,0,.9);
+  font-size:clamp(1.2rem,3.6vw,2rem);letter-spacing:.42em;
+  margin:0 0 22px;color:var(--snow);text-shadow:0 4px 26px rgba(0,0,0,.9);
   text-indent:.42em;
 }
-/* 主題：祭名 */
 .hero__title{
   font-family:var(--mincho);font-weight:700;
-  font-size:clamp(1.85rem,6.2vw,3.9rem);
-  line-height:1.42;letter-spacing:.07em;margin:0 0 34px;
-  text-shadow:0 4px 30px rgba(0,0,0,.88);
+  font-size:clamp(1.85rem,6.2vw,3.9rem);line-height:1.42;
+  letter-spacing:.07em;margin:0 0 34px;text-shadow:0 4px 30px rgba(0,0,0,.88);
 }
 .hero__title span{display:inline-block;}
-.hero__title .sep{
-  display:inline-block;color:var(--ember);margin:0 .12em;
-  font-size:.74em;vertical-align:.1em;
-}
+.hero__title .sep{display:inline-block;color:var(--ember);margin:0 .12em;
+  font-size:.74em;vertical-align:.1em;}
 .hero__title em{
-  font-style:normal;
-  background:linear-gradient(180deg,#fff 32%,var(--ember));
-  -webkit-background-clip:text;background-clip:text;
-  -webkit-text-fill-color:transparent;
+  font-style:normal;background:linear-gradient(180deg,#fff 32%,var(--ember));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
 }
-@media(max-width:560px){
-  .hero__title .sep{display:block;margin:.1em 0;font-size:.5em;}
-}
-.hero__rule{
-  display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 28px;
-}
+@media(max-width:560px){.hero__title .sep{display:block;margin:.1em 0;font-size:.5em;}}
+.hero__rule{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 28px;}
 .hero__rule::before,.hero__rule::after{content:"";height:1px;width:46px;
   background:linear-gradient(90deg,transparent,var(--silver-dim),transparent);}
-.hero__rule span{
-  font-size:.74rem;letter-spacing:.28em;color:var(--silver);
-  text-shadow:0 2px 14px rgba(0,0,0,.9);white-space:nowrap;
-}
+.hero__rule span{font-size:.74rem;letter-spacing:.28em;color:var(--silver);
+  text-shadow:0 2px 14px rgba(0,0,0,.9);white-space:nowrap;}
 .hero__info{font-size:clamp(1.02rem,2.8vw,1.35rem);font-weight:700;
   letter-spacing:.08em;margin:0 0 12px;text-shadow:0 2px 14px rgba(0,0,0,.9);}
 .hero__place{font-size:.9rem;letter-spacing:.06em;color:var(--snow-dim);
   margin:0 0 44px;line-height:2;text-shadow:0 2px 14px rgba(0,0,0,.9);}
 .hero__btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
-
-.hero__dots{
-  position:absolute;right:28px;bottom:34px;z-index:3;
-  display:flex;flex-direction:column;gap:11px;
-}
-.hero__dots b{
-  display:block;width:6px;height:6px;border-radius:50%;
-  background:rgba(201,204,209,.35);transition:background .5s,box-shadow .5s;
-}
+.hero__dots{position:absolute;right:28px;bottom:34px;z-index:3;
+  display:flex;flex-direction:column;gap:11px;}
+.hero__dots b{display:block;width:6px;height:6px;border-radius:50%;
+  background:rgba(201,204,209,.35);transition:background .5s,box-shadow .5s;}
 .hero__dots b.on{background:var(--ember);box-shadow:0 0 12px var(--ember);}
 @media(max-width:700px){.hero__dots{right:16px;bottom:72px;}}
-
-.scrolldown{
-  position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+.scrolldown{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
   z-index:3;color:var(--silver);font-size:.64rem;letter-spacing:.26em;
-  writing-mode:vertical-rl;text-decoration:none;
-}
+  writing-mode:vertical-rl;text-decoration:none;}
 .scrolldown::after{content:"";display:block;width:1px;height:44px;margin:12px auto 0;
-  background:linear-gradient(var(--ember),transparent);
-  animation:line 2.4s ease-in-out infinite;}
+  background:linear-gradient(var(--ember),transparent);animation:line 2.4s ease-in-out infinite;}
 @keyframes line{
   0%{transform:scaleY(0);transform-origin:top;}
   50%{transform:scaleY(1);transform-origin:top;}
@@ -222,14 +185,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   100%{transform:scaleY(0);transform-origin:bottom;}
 }
 
-/* ==========================================================
-   5. ボタン
-   ========================================================== */
-.btn{
-  display:inline-block;padding:18px 42px;border-radius:2px;font-weight:700;
+/* ボタン */
+.btn{display:inline-block;padding:18px 42px;border-radius:2px;font-weight:700;
   text-decoration:none;font-size:.97rem;letter-spacing:.1em;transition:.35s;
-  border:1px solid transparent;position:relative;white-space:nowrap;
-}
+  border:1px solid transparent;position:relative;white-space:nowrap;}
 .btn--flame{background:linear-gradient(135deg,var(--flame),var(--flame-deep));
   color:#fff;box-shadow:0 0 30px rgba(226,82,29,.5);}
 .btn--flame:hover{filter:brightness(1.14);transform:translateY(-2px);
@@ -239,26 +198,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   background:rgba(15,13,12,.26);}
 .btn--silver:hover{background:var(--silver);color:var(--ink);border-color:var(--silver);}
 
-/* ==========================================================
-   6. セクション共通
-   ========================================================== */
+/* セクション共通 */
 .section{padding:clamp(84px,12vw,148px) 20px;position:relative;}
 .inner{max-width:var(--maxw);margin:0 auto;}
 .inner--narrow{max-width:760px;margin:0 auto;}
 .sec--ink{background:var(--ink);}
 .sec--ink2{background:var(--ink-2);}
-
 .sec--photo{position:relative;overflow:hidden;isolation:isolate;}
 .sec--photo .photobg{
   position:absolute;inset:-8% 0 0;height:116%;z-index:-2;
   background-position:center;background-size:cover;background-repeat:no-repeat;
   background-color:var(--ink-2);will-change:transform;
 }
-.sec--photo .photoveil{
-  position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(180deg,rgba(15,13,12,.94),rgba(15,13,12,.86) 50%,rgba(15,13,12,.96));
-}
-
+.sec--photo .photoveil{position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(15,13,12,.94),rgba(15,13,12,.86) 50%,rgba(15,13,12,.96));}
 .sec-head{text-align:center;margin-bottom:clamp(50px,7vw,80px);}
 .sec-head__en{display:inline-block;font-size:.66rem;letter-spacing:.38em;
   color:var(--ember);font-weight:700;margin-bottom:18px;}
@@ -269,9 +222,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .sec-head__sub{font-size:.86rem;color:var(--silver-dim);letter-spacing:.08em;
   margin:18px 0 0;line-height:2;}
 
-/* ==========================================================
-   7. 開催概要
-   ========================================================== */
+/* 開催概要 */
 .outline{border:1px solid rgba(201,204,209,.22);background:rgba(38,35,33,.72);
   -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);}
 .outline table{width:100%;border-collapse:collapse;}
@@ -288,27 +239,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   .outline td{padding-top:0;}
 }
 
-/* ==========================================================
-   8. スクロールストーリー
-   ========================================================== */
-.story__chapter{
-  position:relative;min-height:100svh;display:flex;align-items:center;
-  padding:110px 22px;overflow:hidden;isolation:isolate;
-}
-.story__bg{
-  position:absolute;inset:-9% 0 0;height:118%;z-index:-1;
+/* スクロールストーリー */
+.story__chapter{position:relative;min-height:100svh;display:flex;align-items:center;
+  padding:110px 22px;overflow:hidden;isolation:isolate;}
+.story__bg{position:absolute;inset:-9% 0 0;height:118%;z-index:-1;
   background-position:center;background-size:cover;background-repeat:no-repeat;
-  background-color:var(--ink-2);will-change:transform;
-}
+  background-color:var(--ink-2);will-change:transform;}
 .story__veil{position:absolute;inset:0;z-index:0;}
-.story__box{
-  position:relative;z-index:2;max-width:580px;width:100%;
-  padding:clamp(32px,5vw,50px);
-  background:rgba(15,13,12,.74);
+.story__box{position:relative;z-index:2;max-width:580px;width:100%;
+  padding:clamp(32px,5vw,50px);background:rgba(15,13,12,.74);
   border:1px solid rgba(201,204,209,.2);
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
-  box-shadow:0 24px 70px rgba(0,0,0,.5);
-}
+  box-shadow:0 24px 70px rgba(0,0,0,.5);}
 .story__chapter--right .story__box{margin-left:auto;}
 .story__chapter--center{justify-content:center;text-align:center;}
 .story__chapter--center .story__box{max-width:700px;}
@@ -328,17 +270,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .story__meta dd{margin:0;font-family:var(--mincho);font-size:1.5rem;
   font-weight:700;color:var(--ember);line-height:1;}
 .story__meta dd small{font-size:.46em;margin-left:2px;}
+.ch-mikoshi  .story__bg{background-image:url("mikoshi.JPG");}
+.ch-history  .story__bg{background-image:url("history.jpg");filter:sepia(.32) contrast(1.05);}
+.ch-mizukake .story__bg{background-image:url("mizukake1.JPG");}
+.ch-hubuki   .story__bg{background-image:url("katsugi6.JPG");}
+.ch-taimatsu .story__bg{background-image:url("taimatsu2.JPG");}
+.ch-saito    .story__bg{background-image:url("saitoyaki1.JPG");}
 
-.ch-mikoshi  .story__bg{background-image:url("images/mikoshi.JPG");}
-.ch-history  .story__bg{background-image:url("images/history.jpg");filter:sepia(.32) contrast(1.05);}
-.ch-mizukake .story__bg{background-image:url("images/mizukake1.JPG");}
-.ch-hubuki   .story__bg{background-image:url("images/katsugi6.JPG");}
-.ch-taimatsu .story__bg{background-image:url("images/taimatsu2.JPG");}
-.ch-saito    .story__bg{background-image:url("images/saitoyaki1.JPG");}
-
-/* ==========================================================
-   9. スケジュール
-   ========================================================== */
+/* スケジュール */
 .tl{max-width:860px;margin:0 auto;}
 .tl__item{position:relative;display:grid;grid-template-columns:132px 1fr;
   gap:clamp(20px,3vw,38px);padding-bottom:46px;}
@@ -376,13 +315,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .note{font-size:.85rem;color:var(--silver-dim);margin:40px 0 0;
   text-align:center;line-height:2.1;}
 
-/* ==========================================================
-   10. 参加募集
-   ========================================================== */
+/* 参加募集 */
 .join{position:relative;padding:clamp(90px,13vw,150px) 20px;
   overflow:hidden;isolation:isolate;}
 .join__bg{position:absolute;inset:-8% 0 0;height:116%;z-index:-1;
-  background:url("images/katsugi2.JPG") center/cover no-repeat var(--flame-dark);
+  background:url("katsugi2.JPG") center/cover no-repeat var(--flame-dark);
   will-change:transform;}
 .join__inner{max-width:880px;margin:0 auto;text-align:center;position:relative;z-index:2;}
 .join__ttl{font-family:var(--mincho);font-weight:700;
@@ -413,9 +350,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   letter-spacing:.14em;margin-top:7px;opacity:.78;}
 .join__caution{font-size:.84rem;margin:24px 0 0;color:var(--snow-dim);line-height:2.1;}
 
-/* ==========================================================
-   11. ルート
-   ========================================================== */
+/* ルート */
 .routes{display:grid;gap:26px;grid-template-columns:1fr 1fr;}
 @media(max-width:880px){.routes{grid-template-columns:1fr;}}
 .route{border:1px solid rgba(201,204,209,.22);background:rgba(38,35,33,.72);
@@ -433,9 +368,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   margin:0;line-height:2;}
 .route__zoom{display:inline-block;margin-top:6px;font-weight:700;font-size:.85rem;}
 
-/* ==========================================================
-   12. アクセス
-   ========================================================== */
+/* アクセス */
 .access{display:grid;gap:44px;grid-template-columns:1fr 1fr;align-items:start;}
 @media(max-width:880px){.access{grid-template-columns:1fr;}}
 .access__map{width:100%;aspect-ratio:4/3;border:1px solid rgba(201,204,209,.22);
@@ -448,7 +381,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .access__box p strong{color:#fff;}
 .access__box ul{margin:0;padding-left:1.3em;font-size:.92rem;
   line-height:2.2;color:var(--snow-dim);}
-
 .insta{border:1px solid rgba(201,204,209,.26);
   background:linear-gradient(135deg,rgba(125,21,16,.34),rgba(38,35,33,.7));
   padding:30px 32px;}
@@ -458,9 +390,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .insta__id{display:inline-block;margin-top:14px;font-weight:700;
   font-size:.95rem;letter-spacing:.04em;}
 
-/* ==========================================================
-   13. FAQ
-   ========================================================== */
+/* FAQ */
 .faq{max-width:820px;margin:0 auto;}
 .faq details{border:1px solid rgba(201,204,209,.2);
   background:rgba(38,35,33,.6);margin-bottom:12px;}
@@ -479,9 +409,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   font-family:var(--mincho);color:var(--silver-dim);font-size:1.1rem;font-weight:700;}
 .faq__a strong{color:var(--ember);}
 
-/* ==========================================================
-   14. お問い合わせ・フッター
-   ========================================================== */
+/* お問い合わせ・フッター */
 .contact{text-align:center;}
 .contact__org{font-family:var(--mincho);font-size:1.16rem;font-weight:700;
   letter-spacing:.12em;margin:0 0 18px;color:#fff;}
@@ -490,7 +418,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   text-decoration:none;letter-spacing:.03em;line-height:1.3;
   text-shadow:0 0 34px rgba(255,181,69,.4);}
 .contact__note{font-size:.88rem;color:var(--silver-dim);margin-top:18px;line-height:2.1;}
-
 .footer{background:var(--ink);border-top:1px solid rgba(201,204,209,.16);
   padding:62px 20px 116px;text-align:center;}
 .footer__logo{font-family:var(--mincho);font-size:1.05rem;font-weight:700;
@@ -504,9 +431,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .footer__org{font-size:.88rem;line-height:2.2;margin:0 0 20px;color:var(--snow-dim);}
 .footer__copy{font-size:.78rem;color:var(--silver-dark);margin:0;line-height:2;}
 
-/* ==========================================================
-   15. 固定CTA
-   ========================================================== */
+/* 固定CTA */
 .fixed-cta{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;
   padding:11px 14px calc(11px + env(safe-area-inset-bottom));
   background:rgba(15,13,12,.95);border-top:1px solid rgba(201,204,209,.18);
@@ -517,9 +442,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   font-weight:700;text-decoration:none;font-size:.98rem;letter-spacing:.06em;}
 @media(max-width:980px){.fixed-cta{display:block;}.footer{padding-bottom:124px;}}
 
-/* ==========================================================
-   16. ライトボックス
-   ========================================================== */
+/* ライトボックス */
 .lb{position:fixed;inset:0;z-index:200;background:rgba(10,9,8,.96);
   display:none;align-items:center;justify-content:center;padding:30px;}
 .lb.open{display:flex;}
@@ -530,11 +453,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   width:46px;height:46px;font-size:1.3rem;cursor:pointer;line-height:1;}
 .lb__close:hover{background:var(--silver);color:var(--ink);}
 
-/* ==========================================================
-   17. アニメーション・配慮
-   ========================================================== */
-.rv{opacity:0;transform:translateY(30px);
-  transition:opacity 1s ease,transform 1s ease;}
+/* アニメーション・動きを減らす設定への配慮 */
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease;}
 .rv.on{opacity:1;transform:none;}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto;}
@@ -559,7 +479,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 
 <a class="skip" href="#main">本文へ移動</a>
 
-<!-- ===== ヘッダー ===== -->
 <header class="header" id="header">
   <a class="header__logo" href="#">
     <small>大日如来</small>わらじみこし祭り・お斎灯焼き
@@ -579,13 +498,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 
 <main id="main">
 
-<!-- ===== ヒーロー ===== -->
 <section class="hero">
   <div class="hero__stage" id="heroStage" aria-hidden="true">
-    <div class="hero__slide on" style="background-image:url('images/katsugi1.JPG')"></div>
-    <div class="hero__slide" style="background-image:url('images/mizukake2.JPG')"></div>
-    <div class="hero__slide" style="background-image:url('images/taimatsu3.JPG')"></div>
-    <div class="hero__slide" style="background-image:url('images/saitoyaki2.JPG')"></div>
+    <div class="hero__slide on" style="background-image:url('katsugi1.JPG')"></div>
+    <div class="hero__slide" style="background-image:url('mizukake2.JPG')"></div>
+    <div class="hero__slide" style="background-image:url('taimatsu3.JPG')"></div>
+    <div class="hero__slide" style="background-image:url('saitoyaki2.JPG')"></div>
   </div>
   <div class="veil veil--deep" aria-hidden="true"></div>
   <div class="glow" aria-hidden="true"></div>
@@ -615,9 +533,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   <a class="scrolldown" href="#outline">SCROLL</a>
 </section>
 
-<!-- ===== 開催概要 ===== -->
 <section class="section sec--photo" id="outline">
-  <div class="photobg" data-px="0.16" style="background-image:url('images/kitohshiki1.JPG')" aria-hidden="true"></div>
+  <div class="photobg" data-px="0.16" style="background-image:url('kitohshiki1.JPG')" aria-hidden="true"></div>
   <div class="photoveil" aria-hidden="true"></div>
   <div class="inner inner--narrow">
     <div class="sec-head rv">
@@ -633,7 +550,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
           <tr><th scope="row">開催日</th><td><strong>令和9年1月10日(日)</strong></td></tr>
           <tr><th scope="row">開始時刻</th>
               <td><strong>15:00</strong>　<span class="nb">わらじみこし スタート</span><br>
-                  <span class="nb">担ぎ手の方は 13:50 から着替え・準備</span></td></tr>
+                  <span class="nb">担ぎ手の方は13:50から着替え・準備</span></td></tr>
           <tr><th scope="row">会場</th>
               <td><span class="nb">竜壽院大日如来石仏周辺</span><br>
                   <span class="nb">〒992-0351</span>　<span class="nb">山形県東置賜郡高畠町高畠3654</span></td></tr>
@@ -644,7 +561,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
                   <span class="nb">中止・変更の場合は町公式Instagram</span>
                   <a href="https://www.instagram.com/takahata_town_official/" target="_blank" rel="noopener">@takahata_town_official</a>
                   <span class="nb">でお知らせします</span></td></tr>
-          <tr><th scope="row">駐車場</th><td><span class="nb">高畠町多目的駐車場</span></td></tr>
+          <tr><th scope="row">駐車場</th>
+              <td><span class="nb">高畠町多目的駐車場</span><br>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E5%BD%A2%E7%9C%8C%E6%9D%B1%E7%BD%AE%E8%B3%9C%E9%83%A1%E9%AB%98%E7%95%A0%E7%94%BA%E5%A4%A7%E5%AD%97%E9%AB%98%E7%95%A03704-1" target="_blank" rel="noopener">駐車場の地図を見る →</a></td></tr>
           <tr><th scope="row">主催</th>
               <td><span class="nb">たかはた冬まつり実行委員会</span><br>
                   <span class="nb">大日如来尊保存会</span></td></tr>
@@ -657,7 +576,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   </div>
 </section>
 
-<!-- ===== スクロールストーリー ===== -->
 <div class="story" id="story">
 
   <section class="story__chapter ch-mikoshi">
@@ -667,7 +585,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <p class="story__no">— 其ノ一 —</p>
       <h2 class="story__ttl"><span>旅の安全を願う、</span><br><span>一足の大わらじ</span></h2>
       <p class="story__tx">
-        旧二井宿街道に面する、大日如来尊石仏。<br>
+        旧二井宿街道に面する、大日如来尊石仏。
         その傍らには、行き交う人々の旅の安全を祈願して奉納された、
         巨大な「大わらじ」が静かに祀られています。
       </p>
@@ -685,8 +603,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <p class="story__no">— 其ノ二 —</p>
       <h2 class="story__ttl"><span>昭和50年頃、</span><br><span>祭りのはじまり</span></h2>
       <p class="story__tx">
-        その大わらじを担いで町を巡り、沿道の人々が水をかけて健康を祈願する。<br>
-        こうして生まれたのが、この<em>「わらじみこし祭り」</em>です。<br>
+        その大わらじを担いで町を巡り、沿道の人々が水をかけて健康を祈願する。
+        こうして生まれたのが、この<em>「わらじみこし祭り」</em>です。
         以来半世紀、地域の祈りと藁を編む技が受け継がれてきました。
       </p>
     </div>
@@ -699,8 +617,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <p class="story__no">— 其ノ三 —</p>
       <h2 class="story__ttl"><span>水をかけ、</span><br><span>健康を祈る</span></h2>
       <p class="story__tx">
-        沿道の人々が神輿へ水をかけ、担ぎ手とともに無病息災を願います。<br>
-        極寒のなか、水を浴びながらも歩みを止めない担ぎ手の姿。<br>
+        沿道の人々が神輿へ水をかけ、担ぎ手とともに無病息災を願います。
+        極寒のなか、水を浴びながらも歩みを止めない担ぎ手の姿。
         それが、この祭り最大の見どころです。
       </p>
     </div>
@@ -713,8 +631,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <p class="story__no">— 其ノ四 —</p>
       <h2 class="story__ttl"><span>吹雪のなかを、</span><br><span>それでも前へ</span></h2>
       <p class="story__tx">
-        雪国・高畠町の極寒の冬。<br>
-        降りしきる雪と、浴びる水。<br>
+        雪国・高畠町の極寒の冬。
+        降りしきる雪と、浴びる水。
         それでも前に進む神輿の姿は、ただただ圧巻です。
       </p>
     </div>
@@ -728,7 +646,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <p class="story__no">— 其ノ五 —</p>
       <h2 class="story__ttl"><span>夜を照らす、</span><br><span>松明の列</span></h2>
       <p class="story__tx">
-        日が落ちた雪のまちを、松明の灯りが列をつくって進みます。<br>
+        日が落ちた雪のまちを、松明の灯りが列をつくって進みます。
         雪と炎が織りなす、幻想的な光景。
       </p>
       <dl class="story__meta">
@@ -745,7 +663,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <p class="story__no">— 其ノ六 —</p>
       <h2 class="story__ttl"><span>お斎灯焼き、</span><br><span>そして一年がはじまる</span></h2>
       <p class="story__tx">
-        夜空へ立ち上がる炎を囲み、一年の無病息災を願って祭りを締めくくります。<br>
+        夜空へ立ち上がる炎を囲み、一年の無病息災を願って祭りを締めくくります。
         担ぎ手も、見守る人も、ひとつの火を囲んで。
       </p>
       <dl class="story__meta" style="justify-content:center;">
@@ -756,9 +674,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 
 </div>
 
-<!-- ===== スケジュール ===== -->
 <section class="section sec--photo" id="schedule">
-  <div class="photobg" data-px="0.16" style="background-image:url('images/katsugi4.JPG')" aria-hidden="true"></div>
+  <div class="photobg" data-px="0.16" style="background-image:url('katsugi4.JPG')" aria-hidden="true"></div>
   <div class="photoveil" aria-hidden="true"></div>
   <div class="inner">
     <div class="sec-head rv">
@@ -766,7 +683,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <h2 class="sec-head__ja">当日のスケジュール</h2>
       <p class="sec-head__sub">
         <span class="nb">担ぎ手としてご参加の方は、</span>
-        <span class="nb">13:50 の着替え・準備からご参集ください</span>
+        <span class="nb">13:50の着替え・準備からご参集ください</span>
       </p>
     </div>
     <div class="tl">
@@ -780,7 +697,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
             担ぎ手としてご参加の方は、この時間にお集まりください。
             着替えを済ませ、担ぎ方や当日の流れについてご説明します。
           </p>
-          <p class="tl__note">持ち物：<span class="nb">着替え／タオル</span></p>
+          <p class="tl__note">持ち物：着替え／タオル</p>
         </div>
       </div>
 
@@ -789,9 +706,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
         <div class="tl__body">
           <span class="tl__tag">全員</span>
           <h3 class="tl__ttl">祈祷式</h3>
-          <p class="tl__tx">
-            竜壽院大日如来石仏の前で、祭りの無事と地域の健康を祈願します。
-          </p>
+          <p class="tl__tx">竜壽院大日如来石仏の前で、祭りの無事と地域の健康を祈願します。</p>
         </div>
       </div>
 
@@ -812,9 +727,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
         <div class="tl__body">
           <span class="tl__tag">見どころ</span>
           <h3 class="tl__ttl">松明パレード スタート</h3>
-          <p class="tl__tx">
-            日が落ちた雪のまちを、松明の灯りが列をつくって進みます。
-          </p>
+          <p class="tl__tx">日が落ちた雪のまちを、松明の灯りが列をつくって進みます。</p>
         </div>
       </div>
 
@@ -823,9 +736,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
         <div class="tl__body">
           <span class="tl__tag">見どころ</span>
           <h3 class="tl__ttl">お斎灯焼き 点火</h3>
-          <p class="tl__tx">
-            夜空へ立ち上がる炎を囲み、一年の無病息災を願って祭りを締めくくります。
-          </p>
+          <p class="tl__tx">夜空へ立ち上がる炎を囲み、一年の無病息災を願って祭りを締めくくります。</p>
         </div>
       </div>
 
@@ -838,7 +749,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   </div>
 </section>
 
-<!-- ===== 参加募集 ===== -->
 <section class="join" id="join">
   <div class="join__bg" data-px="0.18" aria-hidden="true"></div>
   <div class="veil veil--flame" aria-hidden="true"></div>
@@ -861,13 +771,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <div class="join__row"><dt>集合場所</dt>
         <dd><span class="nb">竜壽院大日如来石仏周辺</span><br>
             <span class="nb">山形県東置賜郡高畠町高畠3654</span></dd></div>
-      <div class="join__row"><dt>持ち物</dt>
-        <dd><span class="nb">着替え・タオル</span></dd></div>
+      <div class="join__row"><dt>持ち物</dt><dd><span class="nb">着替え・タオル</span></dd></div>
       <div class="join__row"><dt>申込方法</dt>
         <dd><span class="nb">LoGoフォームよりご応募ください</span></dd></div>
       <div class="join__row"><dt>荒天時</dt>
-        <dd>荒天決行<br>
-            <span class="nb">中止・変更時は町公式Instagramでお知らせ</span></dd></div>
+        <dd>荒天決行<br><span class="nb">中止・変更時は町公式Instagramでお知らせ</span></dd></div>
       <div class="join__row"><dt>お問い合わせ</dt>
         <dd><span class="nb">高畠町商工観光課</span>　<a href="tel:0238524482">0238-52-4482</a></dd></div>
     </dl>
@@ -882,12 +790,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   </div>
 </section>
 
-<!-- ===== ルート ===== -->
 <section class="section sec--ink2" id="route">
   <div class="inner">
     <div class="sec-head rv">
       <span class="sec-head__en">ROUTE</span>
-      <h2 class="sec-head__ja">巡行ルート・交通規制</h2>
+      <h2 class="sec-head__ja">巡行ルート</h2>
       <p class="sec-head__sub"><span class="nb">画像をクリックすると拡大表示します</span></p>
     </div>
     <div class="routes">
@@ -897,11 +804,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
           <h3 class="route__ttl">みこしパレード</h3>
         </div>
         <div class="route__img">
-          <img class="zoom" src="images/Mroute.jpg" alt="わらじみこしパレードの巡行ルートと交通規制区間を示した地図" loading="lazy">
+          <img class="zoom" src="Mroute.jpg" alt="わらじみこしパレードの巡行ルートを示した地図" loading="lazy">
         </div>
         <p class="route__ft">
           <span class="nb">大わらじの神輿が巡行します。</span><br>
-          <a class="route__zoom zoom-link" href="images/Mroute.jpg">拡大して見る →</a>
+          <a class="route__zoom zoom-link" href="Mroute.jpg">拡大して見る →</a>
         </p>
       </div>
       <div class="route rv">
@@ -910,26 +817,25 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
           <h3 class="route__ttl">松明パレード</h3>
         </div>
         <div class="route__img">
-          <img class="zoom" src="images/Troute.jpg" alt="松明パレードの巡行ルートと交通規制区間を示した地図" loading="lazy">
+          <img class="zoom" src="Troute.jpg" alt="松明パレードの巡行ルートを示した地図" loading="lazy">
         </div>
         <p class="route__ft">
           <span class="nb">松明の行列が夜のまちを進みます。</span><br>
-          <a class="route__zoom zoom-link" href="images/Troute.jpg">拡大して見る →</a>
+          <a class="route__zoom zoom-link" href="Troute.jpg">拡大して見る →</a>
         </p>
       </div>
     </div>
     <p class="note rv">
-      <span class="nb">巡行時間帯は、ルート沿いで交通規制を行います。</span>
-      <span class="nb">お車でお越しの方はお早めに駐車場へお入りください。</span><br>
-      <span class="nb">規制中は係員の誘導に従ってください。</span>
-      <span class="nb">沿道にお住まいの方には、ご理解とご協力をお願いいたします。</span>
+      <span class="nb">本祭りでは交通規制は行いません。</span>
+      <span class="nb">一般の交通ルールにのっとって巡行します。</span><br>
+      <span class="nb">みこしをご覧になる際は、</span>
+      <span class="nb">周囲の交通状況に十分お気をつけください。</span>
     </p>
   </div>
 </section>
 
-<!-- ===== アクセス ===== -->
 <section class="section sec--photo" id="access">
-  <div class="photobg" data-px="0.16" style="background-image:url('images/kitohshiki2.JPG')" aria-hidden="true"></div>
+  <div class="photobg" data-px="0.16" style="background-image:url('kitohshiki2.JPG')" aria-hidden="true"></div>
   <div class="photoveil" aria-hidden="true"></div>
   <div class="inner">
     <div class="sec-head rv">
@@ -958,16 +864,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
           <p><strong><span class="nb">高畠町多目的駐車場</span></strong></p>
           <ul>
             <li><span class="nb">会場周辺は混雑が予想されます</span></li>
-            <li><span class="nb">巡行時間帯は交通規制があります</span></li>
             <li><span class="nb">路上駐車はご遠慮ください</span></li>
           </ul>
+          <p style="margin-top:12px;">
+            <a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E5%BD%A2%E7%9C%8C%E6%9D%B1%E7%BD%AE%E8%B3%9C%E9%83%A1%E9%AB%98%E7%95%A0%E7%94%BA%E5%A4%A7%E5%AD%97%E9%AB%98%E7%95%A03704-1" target="_blank" rel="noopener">駐車場の地図を見る →</a>
+          </p>
         </div>
         <div class="access__box rv">
           <h3 class="access__ttl">ご来場時のお願い</h3>
           <ul>
             <li><span class="nb">積雪・路面凍結があります。</span><span class="nb">防寒着と滑りにくい靴でお越しください</span></li>
             <li><span class="nb">神輿に水がかかるため、</span><span class="nb">濡れても良い服装がおすすめです</span></li>
-            <li><span class="nb">神輿・松明の通行時は、</span><span class="nb">係員の誘導に従ってください</span></li>
+            <li><span class="nb">交通規制は行いません。</span><span class="nb">見物の際は周囲の車両や交通状況にご注意ください</span></li>
             <li><span class="nb">松明やお斎灯焼きの近くでは、</span><span class="nb">火の取り扱いにご注意ください</span></li>
           </ul>
         </div>
@@ -977,7 +885,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
     <div class="insta rv" style="margin-top:50px;">
       <h3 class="insta__ttl">荒天時のお知らせについて</h3>
       <p class="insta__tx">
-        <span class="nb">本祭りは荒天決行ですが、</span><span class="nb">やむを得ず中止・内容変更となる場合は、</span>
+        <span class="nb">本祭りは荒天決行ですが、</span>
+        <span class="nb">やむを得ず中止・内容変更となる場合は、</span>
         <span class="nb">町公式Instagramで速やかにお知らせします。</span>
         <span class="nb">当日は最新の投稿をご確認ください。</span>
       </p>
@@ -986,7 +895,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   </div>
 </section>
 
-<!-- ===== FAQ ===== -->
 <section class="section sec--ink2" id="faq">
   <div class="inner">
     <div class="sec-head rv">
@@ -996,16 +904,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
     <div class="faq rv">
       <details>
         <summary>参加費はかかりますか。</summary>
-        <div class="faq__a">
-          <span class="nb">参加費は無料です。</span><span class="nb">年齢・性別の制限もございません。</span>
-        </div>
+        <div class="faq__a"><span class="nb">参加費は無料です。</span><span class="nb">年齢・性別の制限もございません。</span></div>
       </details>
       <details>
         <summary>担ぎ手は何時に集合すればよいですか。</summary>
         <div class="faq__a">
           <strong>13:50</strong> <span class="nb">から着替え・準備を行いますので、</span>
           <span class="nb">この時間までにお集まりください。</span>
-          <span class="nb">14:45 から祈祷式、</span><span class="nb">15:00 にわらじみこしがスタートします。</span>
+          <span class="nb">14:45から祈祷式、</span><span class="nb">15:00にわらじみこしがスタートします。</span>
         </div>
       </details>
       <details>
@@ -1020,7 +926,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <details>
         <summary>持ち物は何が必要ですか。</summary>
         <div class="faq__a">
-          <span class="nb">担ぎ手としてご参加の方は、</span><strong><span class="nb">着替えとタオル</span></strong>
+          <span class="nb">担ぎ手としてご参加の方は、</span>
+          <strong><span class="nb">着替えとタオル</span></strong>
           <span class="nb">をお持ちください。</span>
           <span class="nb">神輿に水がかかるため、</span><span class="nb">衣服が濡れます。</span>
         </div>
@@ -1037,7 +944,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
         <summary>見学だけでも楽しめますか。</summary>
         <div class="faq__a">
           <span class="nb">もちろんです。</span>
-          <span class="nb">沿道から神輿に水をかけて健康を祈願する風景が、</span><span class="nb">この祭りの見どころです。</span>
+          <span class="nb">沿道から神輿に水をかけて健康を祈願する風景が、</span>
+          <span class="nb">この祭りの見どころです。</span>
           <span class="nb">夜の松明パレードやお斎灯焼きもぜひご覧ください。</span>
         </div>
       </details>
@@ -1045,8 +953,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
         <summary>雨や雪の場合はどうなりますか。</summary>
         <div class="faq__a">
           <span class="nb">本祭りは</span><strong>荒天決行</strong><span class="nb">です。</span>
-          <span class="nb">降雪・降雨時も実施しますので、</span><span class="nb">防寒・防水対策をしてお越しください。</span>
-          <span class="nb">やむを得ず中止・変更となる場合は、</span><span class="nb">町公式Instagram</span>
+          <span class="nb">降雪・降雨時も実施しますので、</span>
+          <span class="nb">防寒・防水対策をしてお越しください。</span>
+          <span class="nb">やむを得ず中止・変更となる場合は、</span>
+          <span class="nb">町公式Instagram</span>
           <a href="https://www.instagram.com/takahata_town_official/" target="_blank" rel="noopener">@takahata_town_official</a>
           <span class="nb">でお知らせします。</span>
         </div>
@@ -1055,37 +965,41 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
         <summary>どのような服装で行けばよいですか。</summary>
         <div class="faq__a">
           <span class="nb">真冬の屋外での開催です。</span>
-          <span class="nb">防寒着、手袋、帽子、</span><span class="nb">滑りにくい靴をご用意ください。</span>
-          <span class="nb">担ぎ手としてご参加の方は、</span><span class="nb">濡れても良い服装でお越しください。</span>
+          <span class="nb">防寒着、手袋、帽子、</span>
+          <span class="nb">滑りにくい靴をご用意ください。</span>
+          <span class="nb">担ぎ手としてご参加の方は、</span>
+          <span class="nb">濡れても良い服装でお越しください。</span>
         </div>
       </details>
       <details>
         <summary>駐車場や交通規制について教えてください。</summary>
         <div class="faq__a">
-          <span class="nb">高畠町多目的駐車場をご利用ください。</span>
-          <span class="nb">巡行時間帯はルート沿いで交通規制を行います。</span>
-          <span class="nb">詳しくは</span><a href="#route">巡行ルート・交通規制</a><span class="nb">をご確認ください。</span>
+          <span class="nb">駐車場は</span>
+          <a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E5%BD%A2%E7%9C%8C%E6%9D%B1%E7%BD%AE%E8%B3%9C%E9%83%A1%E9%AB%98%E7%95%A0%E7%94%BA%E5%A4%A7%E5%AD%97%E9%AB%98%E7%95%A03704-1" target="_blank" rel="noopener">高畠町多目的駐車場</a>
+          <span class="nb">をご利用ください。</span>
+          <span class="nb">交通規制は行わず、</span><span class="nb">一般の交通ルールにのっとって巡行します。</span>
+          <span class="nb">みこしをご覧になる際も、</span><span class="nb">周囲の交通状況にお気をつけください。</span>
         </div>
       </details>
       <details>
         <summary>申し込みをキャンセルしたい場合は。</summary>
         <div class="faq__a">
-          <span class="nb">高畠町商工観光課</span><span class="nb">（0238-52-4482）</span><span class="nb">までご連絡ください。</span>
+          <span class="nb">高畠町商工観光課</span>
+          <span class="nb">（0238-52-4482）</span><span class="nb">までご連絡ください。</span>
         </div>
       </details>
       <details>
         <summary>写真や動画を撮影してもよいですか。</summary>
         <div class="faq__a">
           <span class="nb">撮影は可能です。</span>
-          <span class="nb">ただし、</span><span class="nb">神輿や松明の進路をふさがないようご配慮ください。</span>
-          <span class="nb">また、</span><span class="nb">会場では広報用の写真撮影を行う場合があります。</span>
+          <span class="nb">ただし、神輿や松明の進路をふさがないようご配慮ください。</span>
+          <span class="nb">また、会場では広報用の写真撮影を行う場合があります。</span>
         </div>
       </details>
     </div>
   </div>
 </section>
 
-<!-- ===== お問い合わせ ===== -->
 <section class="section sec--ink" id="contact">
   <div class="inner inner--narrow contact">
     <div class="sec-head rv">
@@ -1096,8 +1010,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
       <p class="contact__org">高畠町商工観光課</p>
       <a class="contact__tel" href="tel:0238524482">0238-52-4482</a>
       <p class="contact__note">
-        <span class="nb">祭りの内容・参加申し込みに関する</span><span class="nb">ご質問はお気軽にどうぞ。</span><br>
-        <span class="nb">主催：たかはた冬まつり実行委員会</span>／<span class="nb">大日如来尊保存会</span>
+        <span class="nb">祭りの内容・参加申し込みに関する</span>
+        <span class="nb">ご質問はお気軽にどうぞ。</span><br>
+        <span class="nb">主催：たかはた冬まつり実行委員会</span>／
+        <span class="nb">大日如来尊保存会</span>
       </p>
       <p style="margin-top:40px;">
         <a class="btn btn--flame" href="https://logoform.jp/form/Us5A/1832188" target="_blank" rel="noopener">参加を申し込む</a>
@@ -1125,8 +1041,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
     <li><a href="https://www.instagram.com/takahata_town_official/" target="_blank" rel="noopener">町公式Instagram</a></li>
   </ul>
   <p class="footer__org">
-    <span class="nb">主催：たかはた冬まつり実行委員会</span>／<span class="nb">大日如来尊保存会</span><br>
-    <span class="nb">お問い合わせ：高畠町商工観光課</span>　<span class="nb">0238-52-4482</span>
+    <span class="nb">主催：たかはた冬まつり実行委員会</span>／
+    <span class="nb">大日如来尊保存会</span><br>
+    <span class="nb">お問い合わせ：高畠町商工観光課</span>　
+    <span class="nb">0238-52-4482</span>
   </p>
   <p class="footer__copy">最終更新日：令和　年　月　日</p>
 </footer>
@@ -1145,14 +1063,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- ヘッダー ---------- */
+  /* ヘッダー */
   var header = document.getElementById('header');
   function hdr(){
     if(window.scrollY > 70){ header.classList.add('scrolled'); }
     else { header.classList.remove('scrolled'); }
   }
 
-  /* ---------- パララックス ---------- */
+  /* 背景パララックス */
   var pxs = Array.prototype.slice.call(document.querySelectorAll('[data-px]'));
   function parallax(){
     if(reduce) return;
@@ -1177,79 +1095,91 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   window.addEventListener('load', onScroll);
   onScroll();
 
-  /* ---------- ヒーロー：クロスフェード ---------- */
-  var slides = document.querySelectorAll('.hero__slide'),
-      dots = document.querySelectorAll('#heroDots b'),
-      idx = 0;
+  /* ヒーロー写真のクロスフェード */
+  var slides = document.querySelectorAll('.hero__slide');
+  var dots = document.querySelectorAll('#heroDots b');
+  var idx = 0;
   if(slides.length > 1 && !reduce){
-    setInterval(function(){
+    window.setInterval(function(){
       slides[idx].classList.remove('on');
       if(dots[idx]) dots[idx].classList.remove('on');
       idx = (idx + 1) % slides.length;
-      var s = slides[idx];
-      s.style.animation = 'none';
-      void s.offsetWidth;
-      s.style.animation = '';
-      s.classList.add('on');
+      var slide = slides[idx];
+      slide.style.animation = 'none';
+      void slide.offsetWidth;
+      slide.style.animation = '';
+      slide.classList.add('on');
       if(dots[idx]) dots[idx].classList.add('on');
     }, 6200);
   }
 
-  /* ---------- 出現アニメーション ---------- */
-  var rv = document.querySelectorAll('.rv');
+  /* スクロール時の出現アニメーション */
+  var revealItems = document.querySelectorAll('.rv');
   if('IntersectionObserver' in window && !reduce){
-    var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('on');
+          observer.unobserve(entry.target);
+        }
       });
-    }, {rootMargin:'0px 0px -10% 0px', threshold:0.06});
-    rv.forEach(function(el){ io.observe(el); });
+    }, {rootMargin:'0px 0px -10% 0px',threshold:0.06});
+    revealItems.forEach(function(el){observer.observe(el);});
   }else{
-    rv.forEach(function(el){ el.classList.add('on'); });
+    revealItems.forEach(function(el){el.classList.add('on');});
   }
 
-  /* ---------- ページ内リンク ---------- */
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){
-    a.addEventListener('click', function(ev){
-      var id = a.getAttribute('href');
+  /* ページ内リンク */
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click',function(event){
+      var id = link.getAttribute('href');
       if(id === '#' || id.length < 2) return;
-      var t = document.querySelector(id);
-      if(!t) return;
-      ev.preventDefault();
-      var y = t.getBoundingClientRect().top + window.scrollY - 64;
-      window.scrollTo({top:y, behavior: reduce ? 'auto' : 'smooth'});
+      var target = document.querySelector(id);
+      if(!target) return;
+      event.preventDefault();
+      var y = target.getBoundingClientRect().top + window.scrollY - 64;
+      window.scrollTo({top:y,behavior:reduce ? 'auto' : 'smooth'});
     });
   });
 
-  /* ---------- ライトボックス ---------- */
-  var lb = document.getElementById('lb'),
-      lbImg = document.getElementById('lbImg'),
-      lbClose = document.getElementById('lbClose'),
-      last = null;
-  function open(src, alt){
-    last = document.activeElement;
-    lbImg.src = src; lbImg.alt = alt || '';
-    lb.classList.add('open');
+  /* ルート図のライトボックス */
+  var lightbox = document.getElementById('lb');
+  var lightboxImage = document.getElementById('lbImg');
+  var closeButton = document.getElementById('lbClose');
+  var previousFocus = null;
+
+  function openLightbox(src,alt){
+    previousFocus = document.activeElement;
+    lightboxImage.src = src;
+    lightboxImage.alt = alt || '';
+    lightbox.classList.add('open');
     document.body.style.overflow = 'hidden';
-    lbClose.focus();
+    closeButton.focus();
   }
-  function close(){
-    lb.classList.remove('open'); lbImg.src = '';
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    lightboxImage.src = '';
     document.body.style.overflow = '';
-    if(last) last.focus();
+    if(previousFocus) previousFocus.focus();
   }
-  document.querySelectorAll('img.zoom').forEach(function(img){
-    img.addEventListener('click', function(){ open(img.src, img.alt); });
+
+  document.querySelectorAll('img.zoom').forEach(function(image){
+    image.addEventListener('click',function(){ openLightbox(image.src,image.alt); });
   });
-  document.querySelectorAll('a.zoom-link').forEach(function(a){
-    a.addEventListener('click', function(ev){
-      ev.preventDefault(); open(a.getAttribute('href'), '拡大画像');
+  document.querySelectorAll('a.zoom-link').forEach(function(link){
+    link.addEventListener('click',function(event){
+      event.preventDefault();
+      openLightbox(link.getAttribute('href'),'拡大画像');
     });
   });
-  lbClose.addEventListener('click', close);
-  lb.addEventListener('click', function(ev){ if(ev.target === lb) close(); });
-  document.addEventListener('keydown', function(ev){
-    if(ev.key === 'Escape' && lb.classList.contains('open')) close();
+  closeButton.addEventListener('click',closeLightbox);
+  lightbox.addEventListener('click',function(event){
+    if(event.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key === 'Escape' && lightbox.classList.contains('open')){
+      closeLightbox();
+    }
   });
 })();
 </script>
